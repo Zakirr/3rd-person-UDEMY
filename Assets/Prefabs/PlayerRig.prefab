@@ -710,8 +710,8 @@ MonoBehaviour:
   UpdateMethod: 2
   Targets:
   - Object: {fileID: 814032981155228527}
-    Weight: 2
-    Radius: 0.25
+    Weight: 0.25
+    Radius: 2
   m_LegacyTargets: []
 --- !u!1 &1945518996779913222
 GameObject:
@@ -1185,8 +1185,8 @@ MonoBehaviour:
     SplineCurvature: 0.5
   RecenteringTarget: 2
   HorizontalAxis:
-    Value: 12.212818
-    Center: 12.212818
+    Value: 12.212814
+    Center: 12.212814
     Range: {x: -180, y: 180}
     Wrap: 1
     Recentering:
@@ -1477,6 +1477,7 @@ GameObject:
   - component: {fileID: 5271321814451306084}
   - component: {fileID: 4274327126829337206}
   - component: {fileID: 5222274210396719540}
+  - component: {fileID: 8607266818290393158}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -1583,6 +1584,22 @@ MonoBehaviour:
   <RotatiionSlerpValue>k__BackingField: 35
   <Animator>k__BackingField: {fileID: 4583948261441681839}
   <Targeter>k__BackingField: {fileID: 4778519113956022069}
+  <ForceReciever>k__BackingField: {fileID: 8607266818290393158}
+--- !u!114 &8607266818290393158
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3396946008641935200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4aba7e35ba5cf2418cce24034f59026, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ForceReciever
+  characterController: {fileID: 5271321814451306084}
+  verticalVelocity: 0
+  gravity: -35
 --- !u!1 &3443710456308247465
 GameObject:
   m_ObjectHideFlags: 0
@@ -2428,6 +2445,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Targeter
   targets: []
+  cinemachineTargetGroup: {fileID: 4208576235015204877}
 --- !u!135 &6884654643998090783
 SphereCollider:
   m_ObjectHideFlags: 0

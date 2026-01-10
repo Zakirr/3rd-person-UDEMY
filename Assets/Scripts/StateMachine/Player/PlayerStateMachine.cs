@@ -8,6 +8,7 @@ public class PlayerStateMachine : StateMachine
     [field: SerializeField] public float RotatiionSlerpValue { get; private set; }
     [field: SerializeField] public Animator Animator { get; private set; }
     [field: SerializeField] public Targeter Targeter { get; private set; }
+    [field: SerializeField] public ForceReciever ForceReciever { get; private set; }
     public Transform CameraMainTransform { get; private set; }
 
     void Start()

@@ -20,7 +20,7 @@ public class PlayerFreeLookState : PlayerBaseState
     {
         Vector3 movement = CalculateMovement();
 
-        stateMachine.CharacterController.Move(movement * Time.deltaTime * stateMachine.FreeLookMovementSpeed);
+        Move(movement * stateMachine.FreeLookMovementSpeed, Time.deltaTime);
         if(movement.magnitude == 0)
         {
             stateMachine.Animator.SetFloat(FreeLookSpeedHash, 0, AnimatorDampTime, deltaTime);
